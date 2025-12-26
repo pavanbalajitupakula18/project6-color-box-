@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> <Color-box></Color-box></title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    div {
+      border: 2px solid black;
+      height: 200px;
+      width: 200px;
+      margin-top: 120px;
+   margin-left: 500px;
+    }
+    input {
+      border: 2px solid black;
+      height: 30px;
+      width: 200px;
+      margin-top: 80px;
+      margin-left: 500px;
+    }
+  </style>
+</head>
+<body>
+  <div></div>
+  <input type="text" placeholder="Enter color">
+
+  <script>
+    let div1 = document.querySelector("div");
+    let input = document.querySelector("input");
+    input.addEventListener("input", function() {
+      div1.style.backgroundColor = input.value;
+    });
+  </script>
+</body>
+</html>
